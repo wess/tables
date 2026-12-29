@@ -66,7 +66,7 @@ jobs:
           fi
 
       - name: Create GitHub Release
-        uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5
         with:
           tag_name: "v${{ needs.check-version.outputs.version }}"
           body_path: ${{ runner.temp }}/notes.md
